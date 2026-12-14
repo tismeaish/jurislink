@@ -1,0 +1,14 @@
+[
+  {
+    "case_id": "DEMO-CASE-001",
+    "user_id": "demo-user",
+    "title": "Sample property boundary dispute",
+    "description": "My neighbour and I disagree about the legal boundary of our land and ownership documents.",
+    "predicted_category_id": "PRO01",
+    "predicted_category_name": "Property and Land Disputes",
+    "assigned_lawyer_id": "LAW-PRO01-01",
+    "status": "assigned",
+    "created_at": "2026-10-13T09:00:00+05:30",
+    "demo_only": true
+  }
+]

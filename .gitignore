@@ -1,0 +1,24 @@
+# Python
+backend/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+backend/app/services/.model_cache/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Secrets & local env
+.env
+backend/.env
+frontend/.env
+
+# Local Claude Code settings
+.claude/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

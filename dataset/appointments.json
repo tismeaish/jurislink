@@ -1,0 +1,15 @@
+[
+  {
+    "appointment_id": "DEMO-APPT-001",
+    "case_id": "DEMO-CASE-001",
+    "user_id": "demo-user",
+    "lawyer_id": "LAW-PRO01-01",
+    "slot_id": "LAW-PRO01-01-S1",
+    "date": "2026-10-20",
+    "start_time": "10:00",
+    "end_time": "10:30",
+    "status": "requested",
+    "notes": "Synthetic sample appointment; replace with a live booking through the application.",
+    "demo_only": true
+  }
+]

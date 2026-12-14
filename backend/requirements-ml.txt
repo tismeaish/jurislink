@@ -1,0 +1,9 @@
+# Optional: DistilBERT classifier (train_distilbert.py, CLASSIFIER_BACKEND=distilbert).
+# Install the CPU build of PyTorch first (much smaller than the CUDA build):
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+#   pip install -r requirements-ml.txt
+-r requirements.txt
+torch>=2.3
+transformers>=5.0
+accelerate>=0.33
+datasets>=2.20

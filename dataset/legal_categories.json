@@ -1,0 +1,302 @@
+[
+  {
+    "category_id": "FAM01",
+    "name": "Marriage and Family Disputes",
+    "description": "Synthetic demo category for legal matters involving marriage and family disputes.",
+    "keywords": [
+      "marriage dispute",
+      "family dispute",
+      "spouse conflict",
+      "marital rights"
+    ],
+    "active": true
+  },
+  {
+    "category_id": "FAM02",
+    "name": "Divorce and Separation",
+    "description": "Synthetic demo category for legal matters involving divorce and separation.",
+    "keywords": [
+      "divorce",
+      "legal separation",
+      "marital dissolution",
+      "mutual consent divorce"
+    ],
+    "active": true
+  },
+  {
+    "category_id": "FAM03",
+    "name": "Child Custody and Guardianship",
+    "description": "Synthetic demo category for legal matters involving child custody and guardianship.",
+    "keywords": [
+      "child custody",
+      "guardianship",
+      "parenting arrangements",
+      "custody dispute"
+    ],
+    "active": true
+  },
+  {
+    "category_id": "FAM04",
+    "name": "Maintenance and Alimony",
+    "description": "Synthetic demo category for legal matters involving maintenance and alimony.",
+    "keywords": [
+      "maintenance",
+      "alimony",
+      "spousal support",
+      "financial support"
+    ],
+    "active": true
+  },
+  {
+    "category_id": "PRO01",
+    "name": "Property and Land Disputes",
+    "description": "Synthetic demo category for legal matters involving property and land disputes.",
+    "keywords": [
+      "property dispute",
+      "land ownership",
+      "title deed",
+      "boundary dispute"
+    ],
+    "active": true
+  },
+  {
+    "category_id": "PRO02",
+    "name": "Rental and Tenancy Disputes",
+    "description": "Synthetic demo category for legal matters involving rental and tenancy disputes.",
+    "keywords": [
+      "tenant",
+      "landlord",
+      "rental agreement",
+      "eviction"
+    ],
+    "active": true
+  },
+  {
+    "category_id": "PRO03",
+    "name": "Inheritance and Wills",
+    "description": "Synthetic demo category for legal matters involving inheritance and wills.",
+    "keywords": [
+      "inheritance",
+      "will",
+      "succession",
+      "estate dispute"
+    ],
+    "active": true
+  },
+  {
+    "category_id": "CON01",
+    "name": "Contract Disputes",
+    "description": "Synthetic demo category for legal matters involving contract disputes.",
+    "keywords": [
+      "breach of contract",
+      "contract terms",
+      "agreement dispute",
+      "damages"
+    ],
+    "active": true
+  },
+  {
+    "category_id": "COM01",
+    "name": "Company and Corporate Disputes",
+    "description": "Synthetic demo category for legal matters involving company and corporate disputes.",
+    "keywords": [
+      "company dispute",
+      "shareholder",
+      "director dispute",
+      "corporate governance"
+    ],
+    "active": true
+  },
+  {
+    "category_id": "COM02",
+    "name": "Business Formation and Compliance",
+    "description": "Synthetic demo category for legal matters involving business formation and compliance.",
+    "keywords": [
+      "company registration",
+      "business formation",
+      "compliance",
+      "incorporation"
+    ],
+    "active": true
+  },
+  {
+    "category_id": "EMP01",
+    "name": "Employment and Workplace Disputes",
+    "description": "Synthetic demo category for legal matters involving employment and workplace disputes.",
+    "keywords": [
+      "employment dispute",
+      "workplace harassment",
+      "termination",
+      "labour rights"
+    ],
+    "active": true
+  },
+  {
+    "category_id": "EMP02",
+    "name": "Wages and Benefits",
+    "description": "Synthetic demo category for legal matters involving wages and benefits.",
+    "keywords": [
+      "unpaid salary",
+      "wages",
+      "bonus",
+      "employee benefits"
+    ],
+    "active": true
+  },
+  {
+    "category_id": "CON02",
+    "name": "Consumer Protection",
+    "description": "Synthetic demo category for legal matters involving consumer protection.",
+    "keywords": [
+      "consumer complaint",
+      "defective product",
+      "refund",
+      "unfair trade"
+    ],
+    "active": true
+  },
+  {
+    "category_id": "CRI01",
+    "name": "Criminal Law and Defence",
+    "description": "Synthetic demo category for legal matters involving criminal law and defence.",
+    "keywords": [
+      "criminal allegation",
+      "criminal defence",
+      "police complaint",
+      "bail"
+    ],
+    "active": true
+  },
+  {
+    "category_id": "CYB01",
+    "name": "Cybercrime and Online Fraud",
+    "description": "Synthetic demo category for legal matters involving cybercrime and online fraud.",
+    "keywords": [
+      "cybercrime",
+      "online fraud",
+      "phishing",
+      "identity theft"
+    ],
+    "active": true
+  },
+  {
+    "category_id": "IPR01",
+    "name": "Intellectual Property and Copyright",
+    "description": "Synthetic demo category for legal matters involving intellectual property and copyright.",
+    "keywords": [
+      "copyright",
+      "trademark",
+      "patent",
+      "intellectual property"
+    ],
+    "active": true
+  },
+  {
+    "category_id": "TAX01",
+    "name": "Taxation Disputes",
+    "description": "Synthetic demo category for legal matters involving taxation disputes.",
+    "keywords": [
+      "tax notice",
+      "income tax",
+      "tax assessment",
+      "tax appeal"
+    ],
+    "active": true
+  },
+  {
+    "category_id": "EDU01",
+    "name": "Education and Academic Disputes",
+    "description": "Synthetic demo category for legal matters involving education and academic disputes.",
+    "keywords": [
+      "education dispute",
+      "admission",
+      "university",
+      "academic grievance"
+    ],
+    "active": true
+  },
+  {
+    "category_id": "MED01",
+    "name": "Medical Negligence",
+    "description": "Synthetic demo category for legal matters involving medical negligence.",
+    "keywords": [
+      "medical negligence",
+      "hospital negligence",
+      "medical malpractice",
+      "patient rights"
+    ],
+    "active": true
+  },
+  {
+    "category_id": "INS01",
+    "name": "Insurance Claims",
+    "description": "Synthetic demo category for legal matters involving insurance claims.",
+    "keywords": [
+      "insurance claim",
+      "claim rejection",
+      "policy dispute",
+      "insurance settlement"
+    ],
+    "active": true
+  },
+  {
+    "category_id": "BANK01",
+    "name": "Banking and Loan Disputes",
+    "description": "Synthetic demo category for legal matters involving banking and loan disputes.",
+    "keywords": [
+      "banking dispute",
+      "loan recovery",
+      "bank charges",
+      "loan agreement"
+    ],
+    "active": true
+  },
+  {
+    "category_id": "ENV01",
+    "name": "Environmental Law",
+    "description": "Synthetic demo category for legal matters involving environmental law.",
+    "keywords": [
+      "environmental complaint",
+      "pollution",
+      "environmental compliance",
+      "waste disposal"
+    ],
+    "active": true
+  },
+  {
+    "category_id": "CIV01",
+    "name": "Civil Litigation and Recovery",
+    "description": "Synthetic demo category for legal matters involving civil litigation and recovery.",
+    "keywords": [
+      "civil claim",
+      "debt recovery",
+      "damages",
+      "civil suit"
+    ],
+    "active": true
+  },
+  {
+    "category_id": "FRA01",
+    "name": "Fraud and Misrepresentation",
+    "description": "Synthetic demo category for legal matters involving fraud and misrepresentation.",
+    "keywords": [
+      "fraud",
+      "misrepresentation",
+      "deception",
+      "false representation"
+    ],
+    "active": true
+  },
+  {
+    "category_id": "IMM01",
+    "name": "Immigration and Visa Matters",
+    "description": "Synthetic demo category for legal matters involving immigration and visa matters.",
+    "keywords": [
+      "immigration",
+      "visa",
+      "residency",
+      "immigration appeal"
+    ],
+    "active": true
+  }
+]

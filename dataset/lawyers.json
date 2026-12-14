@@ -1,0 +1,2002 @@
+[
+  {
+    "lawyer_id": "LAW-FAM01-01",
+    "name": "Aarav Mehta",
+    "email": "law-fam01-01@example.test",
+    "phone": "+91-90000-00000",
+    "specializations": [
+      "FAM01"
+    ],
+    "specialization_names": [
+      "Marriage and Family Disputes"
+    ],
+    "years_experience": 2,
+    "bar_registration": "DEMO-BAR-0001",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on marriage and family disputes.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-FAM01-01-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-FAM01-01-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-FAM01-01-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-FAM01-02",
+    "name": "Diya Raman Rao",
+    "email": "law-fam01-02@example.test",
+    "phone": "+91-90000-00001",
+    "specializations": [
+      "FAM01"
+    ],
+    "specialization_names": [
+      "Marriage and Family Disputes"
+    ],
+    "years_experience": 4,
+    "bar_registration": "DEMO-BAR-0002",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on marriage and family disputes.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-FAM01-02-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-FAM01-02-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-FAM01-02-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-FAM02-01",
+    "name": "Kabir Iyer",
+    "email": "law-fam02-01@example.test",
+    "phone": "+91-90000-00002",
+    "specializations": [
+      "FAM02"
+    ],
+    "specialization_names": [
+      "Divorce and Separation"
+    ],
+    "years_experience": 5,
+    "bar_registration": "DEMO-BAR-0003",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on divorce and separation.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-FAM02-01-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-FAM02-01-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-FAM02-01-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-FAM02-02",
+    "name": "Meera Shah Shah",
+    "email": "law-fam02-02@example.test",
+    "phone": "+91-90000-00003",
+    "specializations": [
+      "FAM02"
+    ],
+    "specialization_names": [
+      "Divorce and Separation"
+    ],
+    "years_experience": 7,
+    "bar_registration": "DEMO-BAR-0004",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on divorce and separation.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-FAM02-02-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-FAM02-02-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-FAM02-02-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-FAM03-01",
+    "name": "Arjun Nair",
+    "email": "law-fam03-01@example.test",
+    "phone": "+91-90000-00004",
+    "specializations": [
+      "FAM03"
+    ],
+    "specialization_names": [
+      "Child Custody and Guardianship"
+    ],
+    "years_experience": 8,
+    "bar_registration": "DEMO-BAR-0005",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on child custody and guardianship.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-FAM03-01-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-FAM03-01-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-FAM03-01-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-FAM03-02",
+    "name": "Ananya Rao Nair",
+    "email": "law-fam03-02@example.test",
+    "phone": "+91-90000-00005",
+    "specializations": [
+      "FAM03"
+    ],
+    "specialization_names": [
+      "Child Custody and Guardianship"
+    ],
+    "years_experience": 10,
+    "bar_registration": "DEMO-BAR-0006",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on child custody and guardianship.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-FAM03-02-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-FAM03-02-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-FAM03-02-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-FAM04-01",
+    "name": "Rohan Kumar",
+    "email": "law-fam04-01@example.test",
+    "phone": "+91-90000-00006",
+    "specializations": [
+      "FAM04"
+    ],
+    "specialization_names": [
+      "Maintenance and Alimony"
+    ],
+    "years_experience": 11,
+    "bar_registration": "DEMO-BAR-0007",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on maintenance and alimony.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-FAM04-01-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-FAM04-01-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-FAM04-01-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-FAM04-02",
+    "name": "Ishita Menon Das",
+    "email": "law-fam04-02@example.test",
+    "phone": "+91-90000-00007",
+    "specializations": [
+      "FAM04"
+    ],
+    "specialization_names": [
+      "Maintenance and Alimony"
+    ],
+    "years_experience": 13,
+    "bar_registration": "DEMO-BAR-0008",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on maintenance and alimony.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-FAM04-02-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-FAM04-02-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-FAM04-02-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-PRO01-01",
+    "name": "Vikram Das",
+    "email": "law-pro01-01@example.test",
+    "phone": "+91-90000-00008",
+    "specializations": [
+      "PRO01"
+    ],
+    "specialization_names": [
+      "Property and Land Disputes"
+    ],
+    "years_experience": 14,
+    "bar_registration": "DEMO-BAR-0009",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on property and land disputes.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-PRO01-01-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-PRO01-01-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-PRO01-01-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-PRO01-02",
+    "name": "Nila Krishnan Iyer",
+    "email": "law-pro01-02@example.test",
+    "phone": "+91-90000-00009",
+    "specializations": [
+      "PRO01"
+    ],
+    "specialization_names": [
+      "Property and Land Disputes"
+    ],
+    "years_experience": 16,
+    "bar_registration": "DEMO-BAR-0010",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on property and land disputes.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-PRO01-02-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-PRO01-02-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-PRO01-02-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-PRO02-01",
+    "name": "Aarav Mehta",
+    "email": "law-pro02-01@example.test",
+    "phone": "+91-90000-00010",
+    "specializations": [
+      "PRO02"
+    ],
+    "specialization_names": [
+      "Rental and Tenancy Disputes"
+    ],
+    "years_experience": 17,
+    "bar_registration": "DEMO-BAR-0011",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on rental and tenancy disputes.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-PRO02-01-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-PRO02-01-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-PRO02-01-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-PRO02-02",
+    "name": "Diya Raman Rao",
+    "email": "law-pro02-02@example.test",
+    "phone": "+91-90000-00011",
+    "specializations": [
+      "PRO02"
+    ],
+    "specialization_names": [
+      "Rental and Tenancy Disputes"
+    ],
+    "years_experience": 3,
+    "bar_registration": "DEMO-BAR-0012",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on rental and tenancy disputes.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-PRO02-02-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-PRO02-02-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-PRO02-02-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-PRO03-01",
+    "name": "Kabir Iyer",
+    "email": "law-pro03-01@example.test",
+    "phone": "+91-90000-00012",
+    "specializations": [
+      "PRO03"
+    ],
+    "specialization_names": [
+      "Inheritance and Wills"
+    ],
+    "years_experience": 4,
+    "bar_registration": "DEMO-BAR-0013",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on inheritance and wills.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-PRO03-01-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-PRO03-01-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-PRO03-01-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-PRO03-02",
+    "name": "Meera Shah Shah",
+    "email": "law-pro03-02@example.test",
+    "phone": "+91-90000-00013",
+    "specializations": [
+      "PRO03"
+    ],
+    "specialization_names": [
+      "Inheritance and Wills"
+    ],
+    "years_experience": 6,
+    "bar_registration": "DEMO-BAR-0014",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on inheritance and wills.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-PRO03-02-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-PRO03-02-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-PRO03-02-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-CON01-01",
+    "name": "Arjun Nair",
+    "email": "law-con01-01@example.test",
+    "phone": "+91-90000-00014",
+    "specializations": [
+      "CON01"
+    ],
+    "specialization_names": [
+      "Contract Disputes"
+    ],
+    "years_experience": 7,
+    "bar_registration": "DEMO-BAR-0015",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on contract disputes.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-CON01-01-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-CON01-01-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-CON01-01-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-CON01-02",
+    "name": "Ananya Rao Nair",
+    "email": "law-con01-02@example.test",
+    "phone": "+91-90000-00015",
+    "specializations": [
+      "CON01"
+    ],
+    "specialization_names": [
+      "Contract Disputes"
+    ],
+    "years_experience": 9,
+    "bar_registration": "DEMO-BAR-0016",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on contract disputes.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-CON01-02-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-CON01-02-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-CON01-02-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-COM01-01",
+    "name": "Rohan Kumar",
+    "email": "law-com01-01@example.test",
+    "phone": "+91-90000-00016",
+    "specializations": [
+      "COM01"
+    ],
+    "specialization_names": [
+      "Company and Corporate Disputes"
+    ],
+    "years_experience": 10,
+    "bar_registration": "DEMO-BAR-0017",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on company and corporate disputes.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-COM01-01-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-COM01-01-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-COM01-01-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-COM01-02",
+    "name": "Ishita Menon Das",
+    "email": "law-com01-02@example.test",
+    "phone": "+91-90000-00017",
+    "specializations": [
+      "COM01"
+    ],
+    "specialization_names": [
+      "Company and Corporate Disputes"
+    ],
+    "years_experience": 12,
+    "bar_registration": "DEMO-BAR-0018",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on company and corporate disputes.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-COM01-02-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-COM01-02-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-COM01-02-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-COM02-01",
+    "name": "Vikram Das",
+    "email": "law-com02-01@example.test",
+    "phone": "+91-90000-00018",
+    "specializations": [
+      "COM02"
+    ],
+    "specialization_names": [
+      "Business Formation and Compliance"
+    ],
+    "years_experience": 13,
+    "bar_registration": "DEMO-BAR-0019",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on business formation and compliance.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-COM02-01-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-COM02-01-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-COM02-01-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-COM02-02",
+    "name": "Nila Krishnan Iyer",
+    "email": "law-com02-02@example.test",
+    "phone": "+91-90000-00019",
+    "specializations": [
+      "COM02"
+    ],
+    "specialization_names": [
+      "Business Formation and Compliance"
+    ],
+    "years_experience": 15,
+    "bar_registration": "DEMO-BAR-0020",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on business formation and compliance.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-COM02-02-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-COM02-02-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-COM02-02-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-EMP01-01",
+    "name": "Aarav Mehta",
+    "email": "law-emp01-01@example.test",
+    "phone": "+91-90000-00020",
+    "specializations": [
+      "EMP01"
+    ],
+    "specialization_names": [
+      "Employment and Workplace Disputes"
+    ],
+    "years_experience": 16,
+    "bar_registration": "DEMO-BAR-0021",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on employment and workplace disputes.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-EMP01-01-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-EMP01-01-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-EMP01-01-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-EMP01-02",
+    "name": "Diya Raman Rao",
+    "email": "law-emp01-02@example.test",
+    "phone": "+91-90000-00021",
+    "specializations": [
+      "EMP01"
+    ],
+    "specialization_names": [
+      "Employment and Workplace Disputes"
+    ],
+    "years_experience": 2,
+    "bar_registration": "DEMO-BAR-0022",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on employment and workplace disputes.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-EMP01-02-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-EMP01-02-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-EMP01-02-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-EMP02-01",
+    "name": "Kabir Iyer",
+    "email": "law-emp02-01@example.test",
+    "phone": "+91-90000-00022",
+    "specializations": [
+      "EMP02"
+    ],
+    "specialization_names": [
+      "Wages and Benefits"
+    ],
+    "years_experience": 3,
+    "bar_registration": "DEMO-BAR-0023",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on wages and benefits.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-EMP02-01-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-EMP02-01-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-EMP02-01-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-EMP02-02",
+    "name": "Meera Shah Shah",
+    "email": "law-emp02-02@example.test",
+    "phone": "+91-90000-00023",
+    "specializations": [
+      "EMP02"
+    ],
+    "specialization_names": [
+      "Wages and Benefits"
+    ],
+    "years_experience": 5,
+    "bar_registration": "DEMO-BAR-0024",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on wages and benefits.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-EMP02-02-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-EMP02-02-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-EMP02-02-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-CON02-01",
+    "name": "Arjun Nair",
+    "email": "law-con02-01@example.test",
+    "phone": "+91-90000-00024",
+    "specializations": [
+      "CON02"
+    ],
+    "specialization_names": [
+      "Consumer Protection"
+    ],
+    "years_experience": 6,
+    "bar_registration": "DEMO-BAR-0025",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on consumer protection.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-CON02-01-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-CON02-01-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-CON02-01-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-CON02-02",
+    "name": "Ananya Rao Nair",
+    "email": "law-con02-02@example.test",
+    "phone": "+91-90000-00025",
+    "specializations": [
+      "CON02"
+    ],
+    "specialization_names": [
+      "Consumer Protection"
+    ],
+    "years_experience": 8,
+    "bar_registration": "DEMO-BAR-0026",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on consumer protection.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-CON02-02-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-CON02-02-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-CON02-02-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-CRI01-01",
+    "name": "Rohan Kumar",
+    "email": "law-cri01-01@example.test",
+    "phone": "+91-90000-00026",
+    "specializations": [
+      "CRI01"
+    ],
+    "specialization_names": [
+      "Criminal Law and Defence"
+    ],
+    "years_experience": 9,
+    "bar_registration": "DEMO-BAR-0027",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on criminal law and defence.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-CRI01-01-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-CRI01-01-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-CRI01-01-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-CRI01-02",
+    "name": "Ishita Menon Das",
+    "email": "law-cri01-02@example.test",
+    "phone": "+91-90000-00027",
+    "specializations": [
+      "CRI01"
+    ],
+    "specialization_names": [
+      "Criminal Law and Defence"
+    ],
+    "years_experience": 11,
+    "bar_registration": "DEMO-BAR-0028",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on criminal law and defence.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-CRI01-02-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-CRI01-02-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-CRI01-02-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-CYB01-01",
+    "name": "Vikram Das",
+    "email": "law-cyb01-01@example.test",
+    "phone": "+91-90000-00028",
+    "specializations": [
+      "CYB01"
+    ],
+    "specialization_names": [
+      "Cybercrime and Online Fraud"
+    ],
+    "years_experience": 12,
+    "bar_registration": "DEMO-BAR-0029",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on cybercrime and online fraud.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-CYB01-01-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-CYB01-01-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-CYB01-01-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-CYB01-02",
+    "name": "Nila Krishnan Iyer",
+    "email": "law-cyb01-02@example.test",
+    "phone": "+91-90000-00029",
+    "specializations": [
+      "CYB01"
+    ],
+    "specialization_names": [
+      "Cybercrime and Online Fraud"
+    ],
+    "years_experience": 14,
+    "bar_registration": "DEMO-BAR-0030",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on cybercrime and online fraud.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-CYB01-02-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-CYB01-02-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-CYB01-02-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-IPR01-01",
+    "name": "Aarav Mehta",
+    "email": "law-ipr01-01@example.test",
+    "phone": "+91-90000-00030",
+    "specializations": [
+      "IPR01"
+    ],
+    "specialization_names": [
+      "Intellectual Property and Copyright"
+    ],
+    "years_experience": 15,
+    "bar_registration": "DEMO-BAR-0031",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on intellectual property and copyright.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-IPR01-01-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-IPR01-01-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-IPR01-01-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-IPR01-02",
+    "name": "Diya Raman Rao",
+    "email": "law-ipr01-02@example.test",
+    "phone": "+91-90000-00031",
+    "specializations": [
+      "IPR01"
+    ],
+    "specialization_names": [
+      "Intellectual Property and Copyright"
+    ],
+    "years_experience": 17,
+    "bar_registration": "DEMO-BAR-0032",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on intellectual property and copyright.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-IPR01-02-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-IPR01-02-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-IPR01-02-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-TAX01-01",
+    "name": "Kabir Iyer",
+    "email": "law-tax01-01@example.test",
+    "phone": "+91-90000-00032",
+    "specializations": [
+      "TAX01"
+    ],
+    "specialization_names": [
+      "Taxation Disputes"
+    ],
+    "years_experience": 2,
+    "bar_registration": "DEMO-BAR-0033",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on taxation disputes.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-TAX01-01-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-TAX01-01-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-TAX01-01-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-TAX01-02",
+    "name": "Meera Shah Shah",
+    "email": "law-tax01-02@example.test",
+    "phone": "+91-90000-00033",
+    "specializations": [
+      "TAX01"
+    ],
+    "specialization_names": [
+      "Taxation Disputes"
+    ],
+    "years_experience": 4,
+    "bar_registration": "DEMO-BAR-0034",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on taxation disputes.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-TAX01-02-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-TAX01-02-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-TAX01-02-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-EDU01-01",
+    "name": "Arjun Nair",
+    "email": "law-edu01-01@example.test",
+    "phone": "+91-90000-00034",
+    "specializations": [
+      "EDU01"
+    ],
+    "specialization_names": [
+      "Education and Academic Disputes"
+    ],
+    "years_experience": 5,
+    "bar_registration": "DEMO-BAR-0035",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on education and academic disputes.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-EDU01-01-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-EDU01-01-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-EDU01-01-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-EDU01-02",
+    "name": "Ananya Rao Nair",
+    "email": "law-edu01-02@example.test",
+    "phone": "+91-90000-00035",
+    "specializations": [
+      "EDU01"
+    ],
+    "specialization_names": [
+      "Education and Academic Disputes"
+    ],
+    "years_experience": 7,
+    "bar_registration": "DEMO-BAR-0036",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on education and academic disputes.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-EDU01-02-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-EDU01-02-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-EDU01-02-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-MED01-01",
+    "name": "Rohan Kumar",
+    "email": "law-med01-01@example.test",
+    "phone": "+91-90000-00036",
+    "specializations": [
+      "MED01"
+    ],
+    "specialization_names": [
+      "Medical Negligence"
+    ],
+    "years_experience": 8,
+    "bar_registration": "DEMO-BAR-0037",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on medical negligence.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-MED01-01-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-MED01-01-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-MED01-01-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-MED01-02",
+    "name": "Ishita Menon Das",
+    "email": "law-med01-02@example.test",
+    "phone": "+91-90000-00037",
+    "specializations": [
+      "MED01"
+    ],
+    "specialization_names": [
+      "Medical Negligence"
+    ],
+    "years_experience": 10,
+    "bar_registration": "DEMO-BAR-0038",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on medical negligence.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-MED01-02-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-MED01-02-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-MED01-02-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-INS01-01",
+    "name": "Vikram Das",
+    "email": "law-ins01-01@example.test",
+    "phone": "+91-90000-00038",
+    "specializations": [
+      "INS01"
+    ],
+    "specialization_names": [
+      "Insurance Claims"
+    ],
+    "years_experience": 11,
+    "bar_registration": "DEMO-BAR-0039",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on insurance claims.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-INS01-01-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-INS01-01-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-INS01-01-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-INS01-02",
+    "name": "Nila Krishnan Iyer",
+    "email": "law-ins01-02@example.test",
+    "phone": "+91-90000-00039",
+    "specializations": [
+      "INS01"
+    ],
+    "specialization_names": [
+      "Insurance Claims"
+    ],
+    "years_experience": 13,
+    "bar_registration": "DEMO-BAR-0040",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on insurance claims.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-INS01-02-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-INS01-02-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-INS01-02-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-BANK01-01",
+    "name": "Aarav Mehta",
+    "email": "law-bank01-01@example.test",
+    "phone": "+91-90000-00040",
+    "specializations": [
+      "BANK01"
+    ],
+    "specialization_names": [
+      "Banking and Loan Disputes"
+    ],
+    "years_experience": 14,
+    "bar_registration": "DEMO-BAR-0041",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on banking and loan disputes.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-BANK01-01-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-BANK01-01-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-BANK01-01-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-BANK01-02",
+    "name": "Diya Raman Rao",
+    "email": "law-bank01-02@example.test",
+    "phone": "+91-90000-00041",
+    "specializations": [
+      "BANK01"
+    ],
+    "specialization_names": [
+      "Banking and Loan Disputes"
+    ],
+    "years_experience": 16,
+    "bar_registration": "DEMO-BAR-0042",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on banking and loan disputes.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-BANK01-02-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-BANK01-02-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-BANK01-02-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-ENV01-01",
+    "name": "Kabir Iyer",
+    "email": "law-env01-01@example.test",
+    "phone": "+91-90000-00042",
+    "specializations": [
+      "ENV01"
+    ],
+    "specialization_names": [
+      "Environmental Law"
+    ],
+    "years_experience": 17,
+    "bar_registration": "DEMO-BAR-0043",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on environmental law.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-ENV01-01-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-ENV01-01-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-ENV01-01-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-ENV01-02",
+    "name": "Meera Shah Shah",
+    "email": "law-env01-02@example.test",
+    "phone": "+91-90000-00043",
+    "specializations": [
+      "ENV01"
+    ],
+    "specialization_names": [
+      "Environmental Law"
+    ],
+    "years_experience": 3,
+    "bar_registration": "DEMO-BAR-0044",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on environmental law.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-ENV01-02-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-ENV01-02-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-ENV01-02-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-CIV01-01",
+    "name": "Arjun Nair",
+    "email": "law-civ01-01@example.test",
+    "phone": "+91-90000-00044",
+    "specializations": [
+      "CIV01"
+    ],
+    "specialization_names": [
+      "Civil Litigation and Recovery"
+    ],
+    "years_experience": 4,
+    "bar_registration": "DEMO-BAR-0045",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on civil litigation and recovery.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-CIV01-01-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-CIV01-01-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-CIV01-01-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-CIV01-02",
+    "name": "Ananya Rao Nair",
+    "email": "law-civ01-02@example.test",
+    "phone": "+91-90000-00045",
+    "specializations": [
+      "CIV01"
+    ],
+    "specialization_names": [
+      "Civil Litigation and Recovery"
+    ],
+    "years_experience": 6,
+    "bar_registration": "DEMO-BAR-0046",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on civil litigation and recovery.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-CIV01-02-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-CIV01-02-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-CIV01-02-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-FRA01-01",
+    "name": "Rohan Kumar",
+    "email": "law-fra01-01@example.test",
+    "phone": "+91-90000-00046",
+    "specializations": [
+      "FRA01"
+    ],
+    "specialization_names": [
+      "Fraud and Misrepresentation"
+    ],
+    "years_experience": 7,
+    "bar_registration": "DEMO-BAR-0047",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on fraud and misrepresentation.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-FRA01-01-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-FRA01-01-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-FRA01-01-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-FRA01-02",
+    "name": "Ishita Menon Das",
+    "email": "law-fra01-02@example.test",
+    "phone": "+91-90000-00047",
+    "specializations": [
+      "FRA01"
+    ],
+    "specialization_names": [
+      "Fraud and Misrepresentation"
+    ],
+    "years_experience": 9,
+    "bar_registration": "DEMO-BAR-0048",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on fraud and misrepresentation.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-FRA01-02-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-FRA01-02-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-FRA01-02-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-IMM01-01",
+    "name": "Vikram Das",
+    "email": "law-imm01-01@example.test",
+    "phone": "+91-90000-00048",
+    "specializations": [
+      "IMM01"
+    ],
+    "specialization_names": [
+      "Immigration and Visa Matters"
+    ],
+    "years_experience": 10,
+    "bar_registration": "DEMO-BAR-0049",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on immigration and visa matters.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-IMM01-01-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-IMM01-01-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-IMM01-01-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  },
+  {
+    "lawyer_id": "LAW-IMM01-02",
+    "name": "Nila Krishnan Iyer",
+    "email": "law-imm01-02@example.test",
+    "phone": "+91-90000-00049",
+    "specializations": [
+      "IMM01"
+    ],
+    "specialization_names": [
+      "Immigration and Visa Matters"
+    ],
+    "years_experience": 12,
+    "bar_registration": "DEMO-BAR-0050",
+    "profile_summary": "Synthetic demonstration lawyer profile focused on immigration and visa matters.",
+    "availability_status": "available",
+    "available_slots": [
+      {
+        "slot_id": "LAW-IMM01-02-S1",
+        "date": "2026-10-20",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-IMM01-02-S2",
+        "date": "2026-10-20",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "status": "available"
+      },
+      {
+        "slot_id": "LAW-IMM01-02-S3",
+        "date": "2026-10-21",
+        "start_time": "14:00",
+        "end_time": "14:30",
+        "status": "available"
+      }
+    ],
+    "demo_only": true
+  }
+]

@@ -1,0 +1,1752 @@
+[
+  {
+    "text": "Please help me with this legal issue: my spouse and I have a serious disagreement about our marital rights and responsibilities.",
+    "category_id": "FAM01",
+    "category_name": "Marriage and Family Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I am looking for a lawyer because i need legal guidance about a family dispute involving my spouse.",
+    "category_id": "FAM01",
+    "category_name": "Marriage and Family Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "My situation is that there is a conflict in my marriage and I want to understand my legal options.",
+    "category_id": "FAM01",
+    "category_name": "Marriage and Family Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need legal assistance regarding this matter: my family situation has become a legal dispute and I need advice.",
+    "category_id": "FAM01",
+    "category_name": "Marriage and Family Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Can you classify this case? my spouse and I have a serious disagreement about our marital rights and responsibilities.",
+    "category_id": "FAM01",
+    "category_name": "Marriage and Family Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "The problem I want advice on is: i need legal guidance about a family dispute involving my spouse.",
+    "category_id": "FAM01",
+    "category_name": "Marriage and Family Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I would like to know my legal rights because there is a conflict in my marriage and I want to understand my legal options.",
+    "category_id": "FAM01",
+    "category_name": "Marriage and Family Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need to discuss the following issue with a lawyer: my family situation has become a legal dispute and I need advice.",
+    "category_id": "FAM01",
+    "category_name": "Marriage and Family Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "This matter concerns the following: my spouse and I have a serious disagreement about our marital rights and responsibilities.",
+    "category_id": "FAM01",
+    "category_name": "Marriage and Family Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I want to take legal action or understand my options because i need legal guidance about a family dispute involving my spouse.",
+    "category_id": "FAM01",
+    "category_name": "Marriage and Family Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Please help me with this legal issue: i want to understand the legal process for filing for divorce.",
+    "category_id": "FAM02",
+    "category_name": "Divorce and Separation",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I am looking for a lawyer because my spouse and I are considering a legal separation and need advice.",
+    "category_id": "FAM02",
+    "category_name": "Divorce and Separation",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "My situation is that i need guidance about mutual consent divorce and required documents.",
+    "category_id": "FAM02",
+    "category_name": "Divorce and Separation",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need legal assistance regarding this matter: my marriage has broken down and I want to know my legal options for separation.",
+    "category_id": "FAM02",
+    "category_name": "Divorce and Separation",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Can you classify this case? i want to understand the legal process for filing for divorce.",
+    "category_id": "FAM02",
+    "category_name": "Divorce and Separation",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "The problem I want advice on is: my spouse and I are considering a legal separation and need advice.",
+    "category_id": "FAM02",
+    "category_name": "Divorce and Separation",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I would like to know my legal rights because i need guidance about mutual consent divorce and required documents.",
+    "category_id": "FAM02",
+    "category_name": "Divorce and Separation",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need to discuss the following issue with a lawyer: my marriage has broken down and I want to know my legal options for separation.",
+    "category_id": "FAM02",
+    "category_name": "Divorce and Separation",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "This matter concerns the following: i want to understand the legal process for filing for divorce.",
+    "category_id": "FAM02",
+    "category_name": "Divorce and Separation",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I want to take legal action or understand my options because my spouse and I are considering a legal separation and need advice.",
+    "category_id": "FAM02",
+    "category_name": "Divorce and Separation",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Please help me with this legal issue: my former partner and I disagree about child custody arrangements.",
+    "category_id": "FAM03",
+    "category_name": "Child Custody and Guardianship",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I am looking for a lawyer because i need legal advice about guardianship of a minor child.",
+    "category_id": "FAM03",
+    "category_name": "Child Custody and Guardianship",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "My situation is that there is a dispute over who should care for my child after separation.",
+    "category_id": "FAM03",
+    "category_name": "Child Custody and Guardianship",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need legal assistance regarding this matter: i want to understand the legal process for deciding parenting and visitation arrangements.",
+    "category_id": "FAM03",
+    "category_name": "Child Custody and Guardianship",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Can you classify this case? my former partner and I disagree about child custody arrangements.",
+    "category_id": "FAM03",
+    "category_name": "Child Custody and Guardianship",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "The problem I want advice on is: i need legal advice about guardianship of a minor child.",
+    "category_id": "FAM03",
+    "category_name": "Child Custody and Guardianship",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I would like to know my legal rights because there is a dispute over who should care for my child after separation.",
+    "category_id": "FAM03",
+    "category_name": "Child Custody and Guardianship",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need to discuss the following issue with a lawyer: i want to understand the legal process for deciding parenting and visitation arrangements.",
+    "category_id": "FAM03",
+    "category_name": "Child Custody and Guardianship",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "This matter concerns the following: my former partner and I disagree about child custody arrangements.",
+    "category_id": "FAM03",
+    "category_name": "Child Custody and Guardianship",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I want to take legal action or understand my options because i need legal advice about guardianship of a minor child.",
+    "category_id": "FAM03",
+    "category_name": "Child Custody and Guardianship",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Please help me with this legal issue: i need advice about claiming maintenance from my spouse.",
+    "category_id": "FAM04",
+    "category_name": "Maintenance and Alimony",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I am looking for a lawyer because my spouse has stopped providing financial support and I need legal guidance.",
+    "category_id": "FAM04",
+    "category_name": "Maintenance and Alimony",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "My situation is that i want to understand alimony obligations during divorce proceedings.",
+    "category_id": "FAM04",
+    "category_name": "Maintenance and Alimony",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need legal assistance regarding this matter: there is a dispute about financial support for a spouse or dependent.",
+    "category_id": "FAM04",
+    "category_name": "Maintenance and Alimony",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Can you classify this case? i need advice about claiming maintenance from my spouse.",
+    "category_id": "FAM04",
+    "category_name": "Maintenance and Alimony",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "The problem I want advice on is: my spouse has stopped providing financial support and I need legal guidance.",
+    "category_id": "FAM04",
+    "category_name": "Maintenance and Alimony",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I would like to know my legal rights because i want to understand alimony obligations during divorce proceedings.",
+    "category_id": "FAM04",
+    "category_name": "Maintenance and Alimony",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need to discuss the following issue with a lawyer: there is a dispute about financial support for a spouse or dependent.",
+    "category_id": "FAM04",
+    "category_name": "Maintenance and Alimony",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "This matter concerns the following: i need advice about claiming maintenance from my spouse.",
+    "category_id": "FAM04",
+    "category_name": "Maintenance and Alimony",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I want to take legal action or understand my options because my spouse has stopped providing financial support and I need legal guidance.",
+    "category_id": "FAM04",
+    "category_name": "Maintenance and Alimony",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Please help me with this legal issue: my neighbour and I disagree about the legal boundary of our land.",
+    "category_id": "PRO01",
+    "category_name": "Property and Land Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I am looking for a lawyer because i need help resolving a dispute over property ownership documents.",
+    "category_id": "PRO01",
+    "category_name": "Property and Land Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "My situation is that a relative is disputing my ownership of inherited land.",
+    "category_id": "PRO01",
+    "category_name": "Property and Land Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need legal assistance regarding this matter: there is a conflict regarding a property title deed and ownership rights.",
+    "category_id": "PRO01",
+    "category_name": "Property and Land Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Can you classify this case? my neighbour and I disagree about the legal boundary of our land.",
+    "category_id": "PRO01",
+    "category_name": "Property and Land Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "The problem I want advice on is: i need help resolving a dispute over property ownership documents.",
+    "category_id": "PRO01",
+    "category_name": "Property and Land Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I would like to know my legal rights because a relative is disputing my ownership of inherited land.",
+    "category_id": "PRO01",
+    "category_name": "Property and Land Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need to discuss the following issue with a lawyer: there is a conflict regarding a property title deed and ownership rights.",
+    "category_id": "PRO01",
+    "category_name": "Property and Land Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "This matter concerns the following: my neighbour and I disagree about the legal boundary of our land.",
+    "category_id": "PRO01",
+    "category_name": "Property and Land Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I want to take legal action or understand my options because i need help resolving a dispute over property ownership documents.",
+    "category_id": "PRO01",
+    "category_name": "Property and Land Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Please help me with this legal issue: my landlord is trying to evict me despite our rental agreement.",
+    "category_id": "PRO02",
+    "category_name": "Rental and Tenancy Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I am looking for a lawyer because i have a dispute about a security deposit and rent payments.",
+    "category_id": "PRO02",
+    "category_name": "Rental and Tenancy Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "My situation is that my tenant has not followed the terms of the tenancy agreement.",
+    "category_id": "PRO02",
+    "category_name": "Rental and Tenancy Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need legal assistance regarding this matter: i need legal advice about eviction notice and tenant rights.",
+    "category_id": "PRO02",
+    "category_name": "Rental and Tenancy Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Can you classify this case? my landlord is trying to evict me despite our rental agreement.",
+    "category_id": "PRO02",
+    "category_name": "Rental and Tenancy Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "The problem I want advice on is: i have a dispute about a security deposit and rent payments.",
+    "category_id": "PRO02",
+    "category_name": "Rental and Tenancy Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I would like to know my legal rights because my tenant has not followed the terms of the tenancy agreement.",
+    "category_id": "PRO02",
+    "category_name": "Rental and Tenancy Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need to discuss the following issue with a lawyer: i need legal advice about eviction notice and tenant rights.",
+    "category_id": "PRO02",
+    "category_name": "Rental and Tenancy Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "This matter concerns the following: my landlord is trying to evict me despite our rental agreement.",
+    "category_id": "PRO02",
+    "category_name": "Rental and Tenancy Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I want to take legal action or understand my options because i have a dispute about a security deposit and rent payments.",
+    "category_id": "PRO02",
+    "category_name": "Rental and Tenancy Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Please help me with this legal issue: my relatives disagree about how an estate should be distributed.",
+    "category_id": "PRO03",
+    "category_name": "Inheritance and Wills",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I am looking for a lawyer because i need advice about preparing a legally valid will.",
+    "category_id": "PRO03",
+    "category_name": "Inheritance and Wills",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "My situation is that there is a dispute over inheritance of family property.",
+    "category_id": "PRO03",
+    "category_name": "Inheritance and Wills",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need legal assistance regarding this matter: i want to understand succession rights after a family member's death.",
+    "category_id": "PRO03",
+    "category_name": "Inheritance and Wills",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Can you classify this case? my relatives disagree about how an estate should be distributed.",
+    "category_id": "PRO03",
+    "category_name": "Inheritance and Wills",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "The problem I want advice on is: i need advice about preparing a legally valid will.",
+    "category_id": "PRO03",
+    "category_name": "Inheritance and Wills",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I would like to know my legal rights because there is a dispute over inheritance of family property.",
+    "category_id": "PRO03",
+    "category_name": "Inheritance and Wills",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need to discuss the following issue with a lawyer: i want to understand succession rights after a family member's death.",
+    "category_id": "PRO03",
+    "category_name": "Inheritance and Wills",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "This matter concerns the following: my relatives disagree about how an estate should be distributed.",
+    "category_id": "PRO03",
+    "category_name": "Inheritance and Wills",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I want to take legal action or understand my options because i need advice about preparing a legally valid will.",
+    "category_id": "PRO03",
+    "category_name": "Inheritance and Wills",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Please help me with this legal issue: a business partner has breached the terms of our signed contract.",
+    "category_id": "CON01",
+    "category_name": "Contract Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I am looking for a lawyer because i need advice because the other party is refusing to honour an agreement.",
+    "category_id": "CON01",
+    "category_name": "Contract Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "My situation is that there is a dispute about compensation for breach of contract.",
+    "category_id": "CON01",
+    "category_name": "Contract Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need legal assistance regarding this matter: i want to understand my rights under a service agreement.",
+    "category_id": "CON01",
+    "category_name": "Contract Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Can you classify this case? a business partner has breached the terms of our signed contract.",
+    "category_id": "CON01",
+    "category_name": "Contract Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "The problem I want advice on is: i need advice because the other party is refusing to honour an agreement.",
+    "category_id": "CON01",
+    "category_name": "Contract Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I would like to know my legal rights because there is a dispute about compensation for breach of contract.",
+    "category_id": "CON01",
+    "category_name": "Contract Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need to discuss the following issue with a lawyer: i want to understand my rights under a service agreement.",
+    "category_id": "CON01",
+    "category_name": "Contract Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "This matter concerns the following: a business partner has breached the terms of our signed contract.",
+    "category_id": "CON01",
+    "category_name": "Contract Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I want to take legal action or understand my options because i need advice because the other party is refusing to honour an agreement.",
+    "category_id": "CON01",
+    "category_name": "Contract Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Please help me with this legal issue: the directors of our company disagree about control and decision-making.",
+    "category_id": "COM01",
+    "category_name": "Company and Corporate Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I am looking for a lawyer because i need advice about a dispute between company shareholders.",
+    "category_id": "COM01",
+    "category_name": "Company and Corporate Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "My situation is that there is a conflict about company governance and director responsibilities.",
+    "category_id": "COM01",
+    "category_name": "Company and Corporate Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need legal assistance regarding this matter: my business has a corporate dispute involving ownership and management.",
+    "category_id": "COM01",
+    "category_name": "Company and Corporate Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Can you classify this case? the directors of our company disagree about control and decision-making.",
+    "category_id": "COM01",
+    "category_name": "Company and Corporate Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "The problem I want advice on is: i need advice about a dispute between company shareholders.",
+    "category_id": "COM01",
+    "category_name": "Company and Corporate Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I would like to know my legal rights because there is a conflict about company governance and director responsibilities.",
+    "category_id": "COM01",
+    "category_name": "Company and Corporate Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need to discuss the following issue with a lawyer: my business has a corporate dispute involving ownership and management.",
+    "category_id": "COM01",
+    "category_name": "Company and Corporate Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "This matter concerns the following: the directors of our company disagree about control and decision-making.",
+    "category_id": "COM01",
+    "category_name": "Company and Corporate Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I want to take legal action or understand my options because i need advice about a dispute between company shareholders.",
+    "category_id": "COM01",
+    "category_name": "Company and Corporate Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Please help me with this legal issue: i need legal guidance to register a new private limited company.",
+    "category_id": "COM02",
+    "category_name": "Business Formation and Compliance",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I am looking for a lawyer because my startup needs help with incorporation documents and compliance.",
+    "category_id": "COM02",
+    "category_name": "Business Formation and Compliance",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "My situation is that i want to understand legal requirements for setting up a business.",
+    "category_id": "COM02",
+    "category_name": "Business Formation and Compliance",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need legal assistance regarding this matter: our company needs advice on statutory filings and corporate compliance.",
+    "category_id": "COM02",
+    "category_name": "Business Formation and Compliance",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Can you classify this case? i need legal guidance to register a new private limited company.",
+    "category_id": "COM02",
+    "category_name": "Business Formation and Compliance",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "The problem I want advice on is: my startup needs help with incorporation documents and compliance.",
+    "category_id": "COM02",
+    "category_name": "Business Formation and Compliance",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I would like to know my legal rights because i want to understand legal requirements for setting up a business.",
+    "category_id": "COM02",
+    "category_name": "Business Formation and Compliance",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need to discuss the following issue with a lawyer: our company needs advice on statutory filings and corporate compliance.",
+    "category_id": "COM02",
+    "category_name": "Business Formation and Compliance",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "This matter concerns the following: i need legal guidance to register a new private limited company.",
+    "category_id": "COM02",
+    "category_name": "Business Formation and Compliance",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I want to take legal action or understand my options because my startup needs help with incorporation documents and compliance.",
+    "category_id": "COM02",
+    "category_name": "Business Formation and Compliance",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Please help me with this legal issue: i was dismissed from my job and want to understand my legal options.",
+    "category_id": "EMP01",
+    "category_name": "Employment and Workplace Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I am looking for a lawyer because i need advice about a workplace dispute with my employer.",
+    "category_id": "EMP01",
+    "category_name": "Employment and Workplace Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "My situation is that my employer has not followed the terms of my employment contract.",
+    "category_id": "EMP01",
+    "category_name": "Employment and Workplace Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need legal assistance regarding this matter: i want to raise a formal complaint about workplace harassment.",
+    "category_id": "EMP01",
+    "category_name": "Employment and Workplace Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Can you classify this case? i was dismissed from my job and want to understand my legal options.",
+    "category_id": "EMP01",
+    "category_name": "Employment and Workplace Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "The problem I want advice on is: i need advice about a workplace dispute with my employer.",
+    "category_id": "EMP01",
+    "category_name": "Employment and Workplace Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I would like to know my legal rights because my employer has not followed the terms of my employment contract.",
+    "category_id": "EMP01",
+    "category_name": "Employment and Workplace Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need to discuss the following issue with a lawyer: i want to raise a formal complaint about workplace harassment.",
+    "category_id": "EMP01",
+    "category_name": "Employment and Workplace Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "This matter concerns the following: i was dismissed from my job and want to understand my legal options.",
+    "category_id": "EMP01",
+    "category_name": "Employment and Workplace Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I want to take legal action or understand my options because i need advice about a workplace dispute with my employer.",
+    "category_id": "EMP01",
+    "category_name": "Employment and Workplace Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Please help me with this legal issue: my employer has not paid my salary for several months.",
+    "category_id": "EMP02",
+    "category_name": "Wages and Benefits",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I am looking for a lawyer because i need advice about unpaid wages and withheld employee benefits.",
+    "category_id": "EMP02",
+    "category_name": "Wages and Benefits",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "My situation is that my company is refusing to pay a promised bonus.",
+    "category_id": "EMP02",
+    "category_name": "Wages and Benefits",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need legal assistance regarding this matter: there is a dispute over salary dues and final settlement.",
+    "category_id": "EMP02",
+    "category_name": "Wages and Benefits",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Can you classify this case? my employer has not paid my salary for several months.",
+    "category_id": "EMP02",
+    "category_name": "Wages and Benefits",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "The problem I want advice on is: i need advice about unpaid wages and withheld employee benefits.",
+    "category_id": "EMP02",
+    "category_name": "Wages and Benefits",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I would like to know my legal rights because my company is refusing to pay a promised bonus.",
+    "category_id": "EMP02",
+    "category_name": "Wages and Benefits",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need to discuss the following issue with a lawyer: there is a dispute over salary dues and final settlement.",
+    "category_id": "EMP02",
+    "category_name": "Wages and Benefits",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "This matter concerns the following: my employer has not paid my salary for several months.",
+    "category_id": "EMP02",
+    "category_name": "Wages and Benefits",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I want to take legal action or understand my options because i need advice about unpaid wages and withheld employee benefits.",
+    "category_id": "EMP02",
+    "category_name": "Wages and Benefits",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Please help me with this legal issue: a seller refuses to refund me for a defective product.",
+    "category_id": "CON02",
+    "category_name": "Consumer Protection",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I am looking for a lawyer because i need help filing a consumer complaint about poor service.",
+    "category_id": "CON02",
+    "category_name": "Consumer Protection",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "My situation is that a company charged me unfair fees and will not resolve the issue.",
+    "category_id": "CON02",
+    "category_name": "Consumer Protection",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need legal assistance regarding this matter: i purchased a faulty product and want to know my consumer rights.",
+    "category_id": "CON02",
+    "category_name": "Consumer Protection",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Can you classify this case? a seller refuses to refund me for a defective product.",
+    "category_id": "CON02",
+    "category_name": "Consumer Protection",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "The problem I want advice on is: i need help filing a consumer complaint about poor service.",
+    "category_id": "CON02",
+    "category_name": "Consumer Protection",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I would like to know my legal rights because a company charged me unfair fees and will not resolve the issue.",
+    "category_id": "CON02",
+    "category_name": "Consumer Protection",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need to discuss the following issue with a lawyer: i purchased a faulty product and want to know my consumer rights.",
+    "category_id": "CON02",
+    "category_name": "Consumer Protection",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "This matter concerns the following: a seller refuses to refund me for a defective product.",
+    "category_id": "CON02",
+    "category_name": "Consumer Protection",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I want to take legal action or understand my options because i need help filing a consumer complaint about poor service.",
+    "category_id": "CON02",
+    "category_name": "Consumer Protection",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Please help me with this legal issue: i have been accused of an offence and need criminal defence advice.",
+    "category_id": "CRI01",
+    "category_name": "Criminal Law and Defence",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I am looking for a lawyer because the police have contacted me about a complaint and I need legal guidance.",
+    "category_id": "CRI01",
+    "category_name": "Criminal Law and Defence",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "My situation is that i need to understand the legal process after a criminal allegation.",
+    "category_id": "CRI01",
+    "category_name": "Criminal Law and Defence",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need legal assistance regarding this matter: a family member has been arrested and we need advice about bail.",
+    "category_id": "CRI01",
+    "category_name": "Criminal Law and Defence",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Can you classify this case? i have been accused of an offence and need criminal defence advice.",
+    "category_id": "CRI01",
+    "category_name": "Criminal Law and Defence",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "The problem I want advice on is: the police have contacted me about a complaint and I need legal guidance.",
+    "category_id": "CRI01",
+    "category_name": "Criminal Law and Defence",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I would like to know my legal rights because i need to understand the legal process after a criminal allegation.",
+    "category_id": "CRI01",
+    "category_name": "Criminal Law and Defence",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need to discuss the following issue with a lawyer: a family member has been arrested and we need advice about bail.",
+    "category_id": "CRI01",
+    "category_name": "Criminal Law and Defence",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "This matter concerns the following: i have been accused of an offence and need criminal defence advice.",
+    "category_id": "CRI01",
+    "category_name": "Criminal Law and Defence",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I want to take legal action or understand my options because the police have contacted me about a complaint and I need legal guidance.",
+    "category_id": "CRI01",
+    "category_name": "Criminal Law and Defence",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Please help me with this legal issue: someone tricked me into transferring money through an online scam.",
+    "category_id": "CYB01",
+    "category_name": "Cybercrime and Online Fraud",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I am looking for a lawyer because my account was hacked and my identity may have been stolen.",
+    "category_id": "CYB01",
+    "category_name": "Cybercrime and Online Fraud",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "My situation is that i received a phishing message and lost money in a digital transaction.",
+    "category_id": "CYB01",
+    "category_name": "Cybercrime and Online Fraud",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need legal assistance regarding this matter: i need advice about reporting an online fraud incident.",
+    "category_id": "CYB01",
+    "category_name": "Cybercrime and Online Fraud",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Can you classify this case? someone tricked me into transferring money through an online scam.",
+    "category_id": "CYB01",
+    "category_name": "Cybercrime and Online Fraud",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "The problem I want advice on is: my account was hacked and my identity may have been stolen.",
+    "category_id": "CYB01",
+    "category_name": "Cybercrime and Online Fraud",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I would like to know my legal rights because i received a phishing message and lost money in a digital transaction.",
+    "category_id": "CYB01",
+    "category_name": "Cybercrime and Online Fraud",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need to discuss the following issue with a lawyer: i need advice about reporting an online fraud incident.",
+    "category_id": "CYB01",
+    "category_name": "Cybercrime and Online Fraud",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "This matter concerns the following: someone tricked me into transferring money through an online scam.",
+    "category_id": "CYB01",
+    "category_name": "Cybercrime and Online Fraud",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I want to take legal action or understand my options because my account was hacked and my identity may have been stolen.",
+    "category_id": "CYB01",
+    "category_name": "Cybercrime and Online Fraud",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Please help me with this legal issue: another business is using my registered brand name without permission.",
+    "category_id": "IPR01",
+    "category_name": "Intellectual Property and Copyright",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I am looking for a lawyer because i need advice about copyright infringement of my original work.",
+    "category_id": "IPR01",
+    "category_name": "Intellectual Property and Copyright",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "My situation is that i want to protect an invention and understand patent filing.",
+    "category_id": "IPR01",
+    "category_name": "Intellectual Property and Copyright",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need legal assistance regarding this matter: someone copied my design and is selling it commercially.",
+    "category_id": "IPR01",
+    "category_name": "Intellectual Property and Copyright",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Can you classify this case? another business is using my registered brand name without permission.",
+    "category_id": "IPR01",
+    "category_name": "Intellectual Property and Copyright",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "The problem I want advice on is: i need advice about copyright infringement of my original work.",
+    "category_id": "IPR01",
+    "category_name": "Intellectual Property and Copyright",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I would like to know my legal rights because i want to protect an invention and understand patent filing.",
+    "category_id": "IPR01",
+    "category_name": "Intellectual Property and Copyright",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need to discuss the following issue with a lawyer: someone copied my design and is selling it commercially.",
+    "category_id": "IPR01",
+    "category_name": "Intellectual Property and Copyright",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "This matter concerns the following: another business is using my registered brand name without permission.",
+    "category_id": "IPR01",
+    "category_name": "Intellectual Property and Copyright",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I want to take legal action or understand my options because i need advice about copyright infringement of my original work.",
+    "category_id": "IPR01",
+    "category_name": "Intellectual Property and Copyright",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Please help me with this legal issue: i received a tax notice and need help understanding how to respond.",
+    "category_id": "TAX01",
+    "category_name": "Taxation Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I am looking for a lawyer because i want to challenge an income tax assessment.",
+    "category_id": "TAX01",
+    "category_name": "Taxation Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "My situation is that my business has a tax compliance dispute with the authorities.",
+    "category_id": "TAX01",
+    "category_name": "Taxation Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need legal assistance regarding this matter: i need legal guidance about filing an appeal against a tax demand.",
+    "category_id": "TAX01",
+    "category_name": "Taxation Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Can you classify this case? i received a tax notice and need help understanding how to respond.",
+    "category_id": "TAX01",
+    "category_name": "Taxation Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "The problem I want advice on is: i want to challenge an income tax assessment.",
+    "category_id": "TAX01",
+    "category_name": "Taxation Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I would like to know my legal rights because my business has a tax compliance dispute with the authorities.",
+    "category_id": "TAX01",
+    "category_name": "Taxation Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need to discuss the following issue with a lawyer: i need legal guidance about filing an appeal against a tax demand.",
+    "category_id": "TAX01",
+    "category_name": "Taxation Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "This matter concerns the following: i received a tax notice and need help understanding how to respond.",
+    "category_id": "TAX01",
+    "category_name": "Taxation Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I want to take legal action or understand my options because i want to challenge an income tax assessment.",
+    "category_id": "TAX01",
+    "category_name": "Taxation Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Please help me with this legal issue: my college has rejected my grievance about an examination result.",
+    "category_id": "EDU01",
+    "category_name": "Education and Academic Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I am looking for a lawyer because i need advice about a dispute involving admission to an educational institution.",
+    "category_id": "EDU01",
+    "category_name": "Education and Academic Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "My situation is that my university has taken disciplinary action that I want to challenge.",
+    "category_id": "EDU01",
+    "category_name": "Education and Academic Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need legal assistance regarding this matter: there is a dispute about fees or certificates with my educational institution.",
+    "category_id": "EDU01",
+    "category_name": "Education and Academic Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Can you classify this case? my college has rejected my grievance about an examination result.",
+    "category_id": "EDU01",
+    "category_name": "Education and Academic Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "The problem I want advice on is: i need advice about a dispute involving admission to an educational institution.",
+    "category_id": "EDU01",
+    "category_name": "Education and Academic Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I would like to know my legal rights because my university has taken disciplinary action that I want to challenge.",
+    "category_id": "EDU01",
+    "category_name": "Education and Academic Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need to discuss the following issue with a lawyer: there is a dispute about fees or certificates with my educational institution.",
+    "category_id": "EDU01",
+    "category_name": "Education and Academic Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "This matter concerns the following: my college has rejected my grievance about an examination result.",
+    "category_id": "EDU01",
+    "category_name": "Education and Academic Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I want to take legal action or understand my options because i need advice about a dispute involving admission to an educational institution.",
+    "category_id": "EDU01",
+    "category_name": "Education and Academic Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Please help me with this legal issue: i believe a hospital made a serious mistake during my treatment.",
+    "category_id": "MED01",
+    "category_name": "Medical Negligence",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I am looking for a lawyer because i need advice about a possible medical negligence claim.",
+    "category_id": "MED01",
+    "category_name": "Medical Negligence",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "My situation is that a healthcare provider did not obtain proper consent and I need guidance.",
+    "category_id": "MED01",
+    "category_name": "Medical Negligence",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need legal assistance regarding this matter: i want to understand my rights after a medical treatment complication.",
+    "category_id": "MED01",
+    "category_name": "Medical Negligence",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Can you classify this case? i believe a hospital made a serious mistake during my treatment.",
+    "category_id": "MED01",
+    "category_name": "Medical Negligence",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "The problem I want advice on is: i need advice about a possible medical negligence claim.",
+    "category_id": "MED01",
+    "category_name": "Medical Negligence",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I would like to know my legal rights because a healthcare provider did not obtain proper consent and I need guidance.",
+    "category_id": "MED01",
+    "category_name": "Medical Negligence",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need to discuss the following issue with a lawyer: i want to understand my rights after a medical treatment complication.",
+    "category_id": "MED01",
+    "category_name": "Medical Negligence",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "This matter concerns the following: i believe a hospital made a serious mistake during my treatment.",
+    "category_id": "MED01",
+    "category_name": "Medical Negligence",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I want to take legal action or understand my options because i need advice about a possible medical negligence claim.",
+    "category_id": "MED01",
+    "category_name": "Medical Negligence",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Please help me with this legal issue: my insurer rejected a claim and I want to challenge the decision.",
+    "category_id": "INS01",
+    "category_name": "Insurance Claims",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I am looking for a lawyer because there is a dispute about the amount offered under my insurance policy.",
+    "category_id": "INS01",
+    "category_name": "Insurance Claims",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "My situation is that i need legal advice about a delayed insurance settlement.",
+    "category_id": "INS01",
+    "category_name": "Insurance Claims",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need legal assistance regarding this matter: the insurance company says my claim is excluded but I disagree.",
+    "category_id": "INS01",
+    "category_name": "Insurance Claims",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Can you classify this case? my insurer rejected a claim and I want to challenge the decision.",
+    "category_id": "INS01",
+    "category_name": "Insurance Claims",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "The problem I want advice on is: there is a dispute about the amount offered under my insurance policy.",
+    "category_id": "INS01",
+    "category_name": "Insurance Claims",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I would like to know my legal rights because i need legal advice about a delayed insurance settlement.",
+    "category_id": "INS01",
+    "category_name": "Insurance Claims",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need to discuss the following issue with a lawyer: the insurance company says my claim is excluded but I disagree.",
+    "category_id": "INS01",
+    "category_name": "Insurance Claims",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "This matter concerns the following: my insurer rejected a claim and I want to challenge the decision.",
+    "category_id": "INS01",
+    "category_name": "Insurance Claims",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I want to take legal action or understand my options because there is a dispute about the amount offered under my insurance policy.",
+    "category_id": "INS01",
+    "category_name": "Insurance Claims",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Please help me with this legal issue: my bank has charged fees that I believe are incorrect.",
+    "category_id": "BANK01",
+    "category_name": "Banking and Loan Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I am looking for a lawyer because i need advice about a dispute involving loan recovery practices.",
+    "category_id": "BANK01",
+    "category_name": "Banking and Loan Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "My situation is that there is a disagreement about the terms of my loan agreement.",
+    "category_id": "BANK01",
+    "category_name": "Banking and Loan Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need legal assistance regarding this matter: i want to challenge an unauthorised transaction with my bank.",
+    "category_id": "BANK01",
+    "category_name": "Banking and Loan Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Can you classify this case? my bank has charged fees that I believe are incorrect.",
+    "category_id": "BANK01",
+    "category_name": "Banking and Loan Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "The problem I want advice on is: i need advice about a dispute involving loan recovery practices.",
+    "category_id": "BANK01",
+    "category_name": "Banking and Loan Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I would like to know my legal rights because there is a disagreement about the terms of my loan agreement.",
+    "category_id": "BANK01",
+    "category_name": "Banking and Loan Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need to discuss the following issue with a lawyer: i want to challenge an unauthorised transaction with my bank.",
+    "category_id": "BANK01",
+    "category_name": "Banking and Loan Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "This matter concerns the following: my bank has charged fees that I believe are incorrect.",
+    "category_id": "BANK01",
+    "category_name": "Banking and Loan Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I want to take legal action or understand my options because i need advice about a dispute involving loan recovery practices.",
+    "category_id": "BANK01",
+    "category_name": "Banking and Loan Disputes",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Please help me with this legal issue: a nearby facility is causing pollution and I want to know my legal options.",
+    "category_id": "ENV01",
+    "category_name": "Environmental Law",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I am looking for a lawyer because i need advice about an environmental compliance complaint.",
+    "category_id": "ENV01",
+    "category_name": "Environmental Law",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "My situation is that there is an issue involving illegal dumping and environmental harm.",
+    "category_id": "ENV01",
+    "category_name": "Environmental Law",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need legal assistance regarding this matter: i want to report a business for violating environmental requirements.",
+    "category_id": "ENV01",
+    "category_name": "Environmental Law",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Can you classify this case? a nearby facility is causing pollution and I want to know my legal options.",
+    "category_id": "ENV01",
+    "category_name": "Environmental Law",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "The problem I want advice on is: i need advice about an environmental compliance complaint.",
+    "category_id": "ENV01",
+    "category_name": "Environmental Law",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I would like to know my legal rights because there is an issue involving illegal dumping and environmental harm.",
+    "category_id": "ENV01",
+    "category_name": "Environmental Law",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need to discuss the following issue with a lawyer: i want to report a business for violating environmental requirements.",
+    "category_id": "ENV01",
+    "category_name": "Environmental Law",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "This matter concerns the following: a nearby facility is causing pollution and I want to know my legal options.",
+    "category_id": "ENV01",
+    "category_name": "Environmental Law",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I want to take legal action or understand my options because i need advice about an environmental compliance complaint.",
+    "category_id": "ENV01",
+    "category_name": "Environmental Law",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Please help me with this legal issue: someone owes me money and has ignored repeated repayment requests.",
+    "category_id": "CIV01",
+    "category_name": "Civil Litigation and Recovery",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I am looking for a lawyer because i need advice about filing a civil claim to recover losses.",
+    "category_id": "CIV01",
+    "category_name": "Civil Litigation and Recovery",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "My situation is that i want to understand the process for a civil suit seeking damages.",
+    "category_id": "CIV01",
+    "category_name": "Civil Litigation and Recovery",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need legal assistance regarding this matter: there is a non-criminal dispute and I need help choosing a legal remedy.",
+    "category_id": "CIV01",
+    "category_name": "Civil Litigation and Recovery",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Can you classify this case? someone owes me money and has ignored repeated repayment requests.",
+    "category_id": "CIV01",
+    "category_name": "Civil Litigation and Recovery",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "The problem I want advice on is: i need advice about filing a civil claim to recover losses.",
+    "category_id": "CIV01",
+    "category_name": "Civil Litigation and Recovery",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I would like to know my legal rights because i want to understand the process for a civil suit seeking damages.",
+    "category_id": "CIV01",
+    "category_name": "Civil Litigation and Recovery",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need to discuss the following issue with a lawyer: there is a non-criminal dispute and I need help choosing a legal remedy.",
+    "category_id": "CIV01",
+    "category_name": "Civil Litigation and Recovery",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "This matter concerns the following: someone owes me money and has ignored repeated repayment requests.",
+    "category_id": "CIV01",
+    "category_name": "Civil Litigation and Recovery",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I want to take legal action or understand my options because i need advice about filing a civil claim to recover losses.",
+    "category_id": "CIV01",
+    "category_name": "Civil Litigation and Recovery",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Please help me with this legal issue: i paid for a service after receiving false information from the seller.",
+    "category_id": "FRA01",
+    "category_name": "Fraud and Misrepresentation",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I am looking for a lawyer because i believe a business deceived me to obtain money.",
+    "category_id": "FRA01",
+    "category_name": "Fraud and Misrepresentation",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "My situation is that there is a dispute involving alleged fraud and misrepresentation.",
+    "category_id": "FRA01",
+    "category_name": "Fraud and Misrepresentation",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need legal assistance regarding this matter: i need legal advice after discovering that important information was deliberately concealed.",
+    "category_id": "FRA01",
+    "category_name": "Fraud and Misrepresentation",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Can you classify this case? i paid for a service after receiving false information from the seller.",
+    "category_id": "FRA01",
+    "category_name": "Fraud and Misrepresentation",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "The problem I want advice on is: i believe a business deceived me to obtain money.",
+    "category_id": "FRA01",
+    "category_name": "Fraud and Misrepresentation",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I would like to know my legal rights because there is a dispute involving alleged fraud and misrepresentation.",
+    "category_id": "FRA01",
+    "category_name": "Fraud and Misrepresentation",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need to discuss the following issue with a lawyer: i need legal advice after discovering that important information was deliberately concealed.",
+    "category_id": "FRA01",
+    "category_name": "Fraud and Misrepresentation",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "This matter concerns the following: i paid for a service after receiving false information from the seller.",
+    "category_id": "FRA01",
+    "category_name": "Fraud and Misrepresentation",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I want to take legal action or understand my options because i believe a business deceived me to obtain money.",
+    "category_id": "FRA01",
+    "category_name": "Fraud and Misrepresentation",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Please help me with this legal issue: i need advice about a visa refusal and possible appeal options.",
+    "category_id": "IMM01",
+    "category_name": "Immigration and Visa Matters",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I am looking for a lawyer because i want to understand the documents required for a residency application.",
+    "category_id": "IMM01",
+    "category_name": "Immigration and Visa Matters",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "My situation is that there is an immigration status issue that requires legal guidance.",
+    "category_id": "IMM01",
+    "category_name": "Immigration and Visa Matters",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need legal assistance regarding this matter: my visa application has been delayed and I need help understanding the process.",
+    "category_id": "IMM01",
+    "category_name": "Immigration and Visa Matters",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "Can you classify this case? i need advice about a visa refusal and possible appeal options.",
+    "category_id": "IMM01",
+    "category_name": "Immigration and Visa Matters",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "The problem I want advice on is: i want to understand the documents required for a residency application.",
+    "category_id": "IMM01",
+    "category_name": "Immigration and Visa Matters",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I would like to know my legal rights because there is an immigration status issue that requires legal guidance.",
+    "category_id": "IMM01",
+    "category_name": "Immigration and Visa Matters",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I need to discuss the following issue with a lawyer: my visa application has been delayed and I need help understanding the process.",
+    "category_id": "IMM01",
+    "category_name": "Immigration and Visa Matters",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "This matter concerns the following: i need advice about a visa refusal and possible appeal options.",
+    "category_id": "IMM01",
+    "category_name": "Immigration and Visa Matters",
+    "source": "synthetic_template",
+    "demo_only": true
+  },
+  {
+    "text": "I want to take legal action or understand my options because i want to understand the documents required for a residency application.",
+    "category_id": "IMM01",
+    "category_name": "Immigration and Visa Matters",
+    "source": "synthetic_template",
+    "demo_only": true
+  }
+]
