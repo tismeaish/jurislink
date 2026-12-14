@@ -35,6 +35,11 @@ async def lifespan(app: FastAPI):
     try:
         classification.ensure_model()
         logger.info("Classification model ready.")
+        if settings.CLASSIFIER_BACKEND == "distilbert":
+            # Load torch + DistilBERT now, not on the first user request
+            # (otherwise that request waits ~20 s).
+            classification.predict("warm up the distilbert classifier model")
+            logger.info("DistilBERT model loaded.")
     except Exception as exc:  # noqa: BLE001
         logger.warning("Classification model not ready at startup: %s", exc)
 
